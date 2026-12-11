@@ -26,16 +26,7 @@ Web aplikacija za praćenje prijava na poslove. .NET 9 backend + React TypeScrip
 
 ## 📝 Environment Varijable
 
-### Frontend (.env)
-```bash
-# Development
-VITE_API_URL=https://job-tracker-six-delta.vercel.app/
 
-# Production - zamijeni sa svojim Render URL-om
-VITE_API_URL=https://jobtracker-api-6nh2.onrender.com
-```
-
----
 
 ## 📄 Licenca
 
