@@ -24,10 +24,6 @@ Web aplikacija za praćenje prijava na poslove. .NET 9 backend + React TypeScrip
 **Frontend:** Vercel  
 **Database:** Render PostgreSQL
 
-## 📝 Environment Varijable
-
-
-
 ## 📄 Licenca
 
 # 📋 Job Tracker
@@ -57,18 +53,6 @@ Web application for tracking job applications. .NET 9 backend + React TypeScript
 **Backend:** Render (Docker)  
 **Frontend:** Vercel  
 **Database:** Render PostgreSQL
-
-## 📝 Environment Variables
-
-### Frontend (.env)
-```bash
-# Development
-VITE_API_URL=https://job-tracker-six-delta.vercel.app/
-
-# Production - replace with your Render URL
-VITE_API_URL=https://jobtracker-api-6nh2.onrender.com
-```
-
 
 
 ## 📄 License
